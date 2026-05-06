@@ -1,0 +1,2 @@
+Hello Team, testing the git commands
+adding some more commands by maodifying  this file while it is in the statging area.
